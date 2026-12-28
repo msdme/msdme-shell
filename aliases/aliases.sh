@@ -1,0 +1,8 @@
+alias :q='exit'
+alias tinker='php artisan tinker'
+alias cls='clear && ll'
+alias ll='ls -lah'
+alias llt='ls -lahlt'
+alias lls='ls -lahlS'
+alias nv='nvim'
+alias art='php artisan'
