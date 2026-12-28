@@ -17,3 +17,9 @@ this order:
 
 Files in each folder are loaded alphabetically. Add a `.sh` file to the folder
 that matches its purpose; empty folders are fine.
+
+On the first interactive Zsh startup, the configuration offers to install the
+Powerlevel10k theme under `${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes`.
+The choice is saved under `${XDG_STATE_HOME:-$HOME/.local/state}/msdme-shell`,
+so the prompt is shown once. If installed, enable it in the Oh My Zsh settings
+with `ZSH_THEME="powerlevel10k/powerlevel10k"`.
