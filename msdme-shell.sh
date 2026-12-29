@@ -20,6 +20,9 @@ _msdme_shell_dir=$(CDPATH= cd -P "$_msdme_shell_dir" 2>/dev/null && pwd -P) || {
   return 1 2>/dev/null || exit 1
 }
 
+# Keep the resolved checkout path available to functions such as `msdme update`.
+_MSDME_SHELL_DIR=$_msdme_shell_dir
+
 _msdme_shell_load_dir() {
   local _msdme_shell_load_dir_path _msdme_shell_file
   _msdme_shell_load_dir_path=$1
